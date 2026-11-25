@@ -304,9 +304,9 @@ get-proto@^1.0.1:
     dunder-proto "^1.0.1"
     es-object-atoms "^1.0.0"
 
-"gobou@github:pooza/gobou#v0.2.0":
-  version "0.2.0"
-  resolved "https://codeload.github.com/pooza/gobou/tar.gz/11189e1008fa3653fba914213b83d18c74a4698c"
+"gobou@github:pooza/gobou#v0.5.0":
+  version "0.5.0"
+  resolved "https://codeload.github.com/pooza/gobou/tar.gz/05d0192d9b01dfca9d2a0cfce7bea3f3ac0a4ed6"
 
 gopd@^1.2.0:
   version "1.2.0"
